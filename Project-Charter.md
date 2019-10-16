@@ -4,7 +4,7 @@
 
 # Obiettivi del progetto
 
-# Attori Principali e loro ruolo (STAKHOLDERs)
+# Attori Principali e loro ruolo (STAKEHOLDERs)
 
 # Ambito di progetto
 
