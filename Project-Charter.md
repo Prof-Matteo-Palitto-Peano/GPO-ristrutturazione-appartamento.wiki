@@ -53,6 +53,10 @@ Ogni obiettivo è legato ad una scadenza, e prevede tutta una serie di step di v
 # Ambito di progetto
 ![image](https://user-images.githubusercontent.com/56297329/66914881-08db9380-f018-11e9-8210-3bcd12f93ebe.png)
 # Analisi dei rischi
+1. sicuramente ci saranno cose a cui non ho pensato che possono poi fare lievitare i costi e allungare i tempi
+2. possono esserci imprevisti, come danni all'appartamento o ai vicini che possono far lievitare i costi e allungare i tempi
+3. Architetto, azienda edile, comune e/o condominio potrebbero non generare i vari lavori in tempi dovuti
+4. La qualita' del lavoro potrebbe non essere soddisfacente e quindi l'app potrebbe non essere cosi' accogliente
 
 # Piano logico temporale
 
