@@ -1,9 +1,22 @@
 # Breve descrizione dell'idea
+Sono entrato in un nuovo capitolo della storia della mia vita, mi sono diplomato, ho trovato un lavoro, e adesso vado a vivere da solo.
 
+Ho trovato questo appartamento che pero' ha bisogno di una completa ristrutturazione.
+
+Vorrei che l'appartamento fosse accogliente e si addicesse al mio stile di vita.
+
+Non e' molto grande ma vorrei che ci fosse la stanza da letto per me e una stanza da letto per gli ospiti, visto che mi piace molto ospitare amici.
+
+Vorrei ci fosse un Open-Space con cucina e soggiorno fusi in una unica stanza.
 # Benefici attesi dalla sua realizzazione
+1. respirare un aria di nuovo, giovane e moderno, che rispecchiasse i miei gusti.
+2. poter avere posto per tette le cose (abbastanza armadi)
+3. ambienti luminosi
+4. poter avere posto per lavatrice e asciugatrice
+5. cucina con lavastoviglie
+6. camera per gli ospiti che possa anche funzionare come studio
 
 # Obiettivi del progetto
-
 ***
 
 * S = Specific (Specifico)
@@ -18,12 +31,24 @@ Prima di impiegare, tempo, risorse e denaro, valuta se ne valga davvero la pena,
 Ogni obiettivo è legato ad una scadenza, e prevede tutta una serie di step di verifica, che implichino precise relazioni tra le varie attività necessarie al suo compimento. 
 
 ***
+1. Open-Space (fusione cucina + soggiorno)
+2. 2 camere da letto
+3. 2da camera che possa ospitare scrivania
+4. n.1 bagno che possa ospitare lavatrice e asciugatrice a gas
+5. n.1 armadio per camera padronale
+6. n.1 armadio per camera ospiti/stuodio
+7. n.1 armadio bagno/lavanderia
+8. n.1 armadio soggiorno/cucina
+9. impianto domotico
 
-1. 1 camera da letto padronale
-2. 1 camera ospiti
-2. 1 bagno
-3. 
 # Attori Principali e loro ruolo (STAKEHOLDERs)
+1. committente: Me medesimo
+2. Project Manager: Me medesimo
+3. Architetto: studio pinco-pallo
+4. Azienda edile: ristrutturazione S.r.l.
+5. Finanzieri: Genitori, banca
+6. Permessi: comune e condominio
+7. Disturbati: condomini
 
 # Ambito di progetto
 ![image](https://user-images.githubusercontent.com/56297329/66914881-08db9380-f018-11e9-8210-3bcd12f93ebe.png)
