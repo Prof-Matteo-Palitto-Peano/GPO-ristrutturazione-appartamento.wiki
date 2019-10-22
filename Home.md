@@ -1,4 +1,4 @@
-Welcome to the GOP-ristrutturazione-appartamento wiki!
+Welcome to the GPO-ristrutturazione-appartamento wiki!
 
 Mamma e Papà mi hanno lasciato un appartamento... oramai mi sono diplomato e lavoro, è ora di iniziare la mia vita!
 
@@ -9,4 +9,4 @@ Una cosa e' identificare un problema 6 mesi prima che si verifichi, dove avrei m
 
 Normalmente un problema identificato e risolto in anticipo (prima che si verifichi) costa in termini di risorse e tempo circa 1/10 rispetto a quanto costerebbe doverlo risolvere a posteriori.
 
-Il [Project Charter](https://github.com/Prof-Matteo-Palitto-Peano/GOP-ristrutturazione-appartamento/wiki/Project-Charter) e' il primo documento redatto del progetto di ristrutturazione dell'appartamento. Ha lo scopo di aiutare il Project Manager a pensare in maniera ordinata, progressiva, e completa a tutti gli aspetti che dovranno essere affrontati. Inoltre il [Project Charter](https://github.com/Prof-Matteo-Palitto-Peano/GOP-ristrutturazione-appartamento/wiki/Project-Charter) e' il documento che aiuta a stabilire la comunicazione tra gli Attori principali del progetto.
+Il [Project Charter](https://github.com/Prof-Matteo-Palitto-Peano/GPO-ristrutturazione-appartamento/wiki/Project-Charter) e' il primo documento redatto del progetto di ristrutturazione dell'appartamento. Ha lo scopo di aiutare il Project Manager a pensare in maniera ordinata, progressiva, e completa a tutti gli aspetti che dovranno essere affrontati. Inoltre il [Project Charter](https://github.com/Prof-Matteo-Palitto-Peano/GPO-ristrutturazione-appartamento/wiki/Project-Charter) e' il documento che aiuta a stabilire la comunicazione tra gli Attori principali del progetto.
