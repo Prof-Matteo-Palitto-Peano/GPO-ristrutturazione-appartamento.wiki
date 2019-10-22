@@ -10,7 +10,7 @@ Non e' molto grande ma vorrei che ci fosse la stanza da letto per me e una stanz
 Vorrei ci fosse un Open-Space con cucina e soggiorno fusi in una unica stanza.
 # Benefici attesi dalla sua realizzazione
 1. respirare un aria di nuovo, giovane e moderno, che rispecchiasse i miei gusti.
-2. poter avere posto per tette le cose (abbastanza armadi)
+2. poter avere posto per tutte le cose (abbastanza armadi)
 3. ambienti luminosi
 4. poter avere posto per lavatrice e asciugatrice
 5. cucina con lavastoviglie
@@ -36,7 +36,7 @@ Ogni obiettivo è legato ad una scadenza, e prevede tutta una serie di step di v
 3. 2da camera che possa ospitare scrivania
 4. n.1 bagno che possa ospitare lavatrice e asciugatrice a gas
 5. n.1 armadio per camera padronale
-6. n.1 armadio per camera ospiti/stuodio
+6. n.1 armadio per camera ospiti/studio
 7. n.1 armadio bagno/lavanderia
 8. n.1 armadio soggiorno/cucina
 9. impianto domotico
@@ -56,10 +56,17 @@ Ogni obiettivo è legato ad una scadenza, e prevede tutta una serie di step di v
 1. sicuramente ci saranno cose a cui non ho pensato che possono poi fare lievitare i costi e allungare i tempi
 2. possono esserci imprevisti, come danni all'appartamento o ai vicini che possono far lievitare i costi e allungare i tempi
 3. Architetto, azienda edile, comune e/o condominio potrebbero non generare i vari lavori in tempi dovuti
-4. La qualita' del lavoro potrebbe non essere soddisfacente e quindi l'app potrebbe non essere cosi' accogliente
+4. La qualità' del lavoro potrebbe non essere soddisfacente e quindi l'appartamento potrebbe non essere cosi' accogliente
 
 # Piano logico temporale
 
 # Piano dei costi
+
+***
+
+Partendo dalla lista delle attività come definito nell'ambito del progetto, posso fare una stima dei costi delle varie attività e la somma totale di tali costi costituisce il preventivo del progetto.
+Devo poi considerare una riserva per gli imprevisti e per le attività a cui non ho pensato.
+
+***
 
 # Procedure di verifica dell'avanzamento dei lavori
