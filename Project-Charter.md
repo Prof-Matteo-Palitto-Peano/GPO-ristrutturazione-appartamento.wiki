@@ -59,7 +59,7 @@ Ogni obiettivo è legato ad una scadenza, e prevede tutta una serie di step di v
 4. La qualità' del lavoro potrebbe non essere soddisfacente e quindi l'appartamento potrebbe non essere cosi' accogliente
 
 # Piano logico temporale
-
+Uso [ONLINE GANT](https://www.officetimeline.com/online/gantt-chart-maker)
 # Piano dei costi
 
 ***
