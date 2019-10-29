@@ -60,6 +60,7 @@ Ogni obiettivo è legato ad una scadenza, e prevede tutta una serie di step di v
 
 # Piano logico temporale
 Uso [ONLINE GANT](https://www.officetimeline.com/online/gantt-chart-maker)
+![GanttApt](https://user-images.githubusercontent.com/56297329/67746125-1b959580-fa26-11e9-9161-ee4863c1686b.png)
 # Piano dei costi
 
 ***
