@@ -51,6 +51,18 @@ Ogni obiettivo è legato ad una scadenza, e prevede tutta una serie di step di v
 7. Disturbati: condomini
 
 # Ambito di progetto
+L'ambito del progetto (Scope in inglese), definiamo tutto cio' che e' **incluso** e tutto cio' che e' **escluso** dal progetto. Questo e' utile per enfatizzare e dichiarare nero su bianco i confini del progetto in modo che siano chiari a chiunque legga il documento e quindi in primis agli attori del progetto.
+
+In una metafora geografica, descrivendo un area, ad esempio il centro di Torino, per essere piu' chiari di cosa intendiamo potremmo dire:
+
+_È delimitato:
+
+a nord da Corso Regina Margherita (quartiere Aurora) e Corso San Maurizio (quartiere Vanchiglia)
+a ovest da Corso Inghilterra (quartiere Cit Turin) e Corso Principe Oddone (quartiere San Donato)
+a sud da Corso Vittorio Emanuele II (quartieri Crocetta e San Salvario)
+a est dal fiume Po (quartiere Borgo Po)_
+
+La parte piu' importante della definizione dell'ambito e' la **Work Breakdown Structure**, in cui il progetto viene suddiviso in sottoprogetti e i sottoprogetti in sotto-sottoprogetti che costituisce la struttura ad albero rovesciato le cui estremita' (foglie) sono tutte le attivita' del progetto.
 ![image](https://user-images.githubusercontent.com/56297329/66914881-08db9380-f018-11e9-8210-3bcd12f93ebe.png)
 # Analisi dei rischi
 1. sicuramente ci saranno cose a cui non ho pensato che possono poi fare lievitare i costi e allungare i tempi
