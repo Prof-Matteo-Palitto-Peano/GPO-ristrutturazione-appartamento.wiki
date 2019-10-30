@@ -40,6 +40,7 @@ Ogni obiettivo è legato ad una scadenza, e prevede tutta una serie di step di v
 7. n.1 armadio bagno/lavanderia
 8. n.1 armadio soggiorno/cucina
 9. impianto domotico
+10. Realizzato in 6 mesi
 
 # Attori Principali e loro ruolo (STAKEHOLDERs)
 1. committente: Me medesimo
