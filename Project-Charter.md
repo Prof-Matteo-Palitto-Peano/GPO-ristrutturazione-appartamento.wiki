@@ -54,6 +54,7 @@ Ogni obiettivo è legato ad una scadenza, e prevede tutta una serie di step di v
 L'ambito del progetto (Scope in inglese), definisce tutto cio' che e' **incluso** e tutto cio' che e' **escluso** dal progetto. Questo e' utile per enfatizzare e dichiarare nero su bianco i confini del progetto in modo che siano chiari a chiunque legga il documento, e quindi in primis, agli attori del progetto.
 
 In una metafora geografica, descrivendo un area, ad esempio il centro di Torino, per essere piu' chiari di cosa intendiamo, potremmo dire che:
+
 ``
 È delimitato:
 
@@ -62,6 +63,7 @@ a ovest da Corso Inghilterra (quartiere Cit Turin) e Corso Principe Oddone (quar
 a sud da Corso Vittorio Emanuele II (quartieri Crocetta e San Salvario)
 a est dal fiume Po (quartiere Borgo Po)
 ``
+
 La parte piu' importante della definizione dell'ambito e' la **Work Breakdown Structure**, in cui il progetto viene suddiviso in sottoprogetti e i sottoprogetti in sotto-sottoprogetti, definenedo una struttura ad albero rovesciato le cui estremita' (foglie) sono tutte le attivita' del progetto.
 
 ***
