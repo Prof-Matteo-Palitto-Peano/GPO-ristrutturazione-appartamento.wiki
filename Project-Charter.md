@@ -55,14 +55,14 @@ L'ambito del progetto (Scope in inglese), definisce tutto cio' che e' **incluso*
 
 In una metafora geografica, descrivendo un area, ad esempio il centro di Torino, per essere piu' chiari di cosa intendiamo, potremmo dire che:
 
-``
+```
 È delimitato:
 
 a nord da Corso Regina Margherita (quartiere Aurora) e Corso San Maurizio (quartiere Vanchiglia)
 a ovest da Corso Inghilterra (quartiere Cit Turin) e Corso Principe Oddone (quartiere San Donato)
 a sud da Corso Vittorio Emanuele II (quartieri Crocetta e San Salvario)
 a est dal fiume Po (quartiere Borgo Po)
-``
+```
 
 La parte piu' importante della definizione dell'ambito e' la **Work Breakdown Structure**, in cui il progetto viene suddiviso in sottoprogetti e i sottoprogetti in sotto-sottoprogetti, definenedo una struttura ad albero rovesciato le cui estremita' (foglie) sono tutte le attivita' del progetto.
 
