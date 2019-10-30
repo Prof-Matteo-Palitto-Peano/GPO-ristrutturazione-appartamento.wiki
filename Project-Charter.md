@@ -76,7 +76,7 @@ La parte piu' importante della definizione dell'ambito e' la **Work Breakdown St
 4. La qualità' del lavoro potrebbe non essere soddisfacente e quindi l'appartamento potrebbe non essere cosi' accogliente
 
 # Piano logico temporale
-Uso [ONLINE GANT](https://www.officetimeline.com/online/gantt-chart-maker)
+Uso [ONLINE GANTT](https://www.officetimeline.com/online/gantt-chart-maker)
 ![Information Technology](https://user-images.githubusercontent.com/56297329/67747425-f5bdc000-fa28-11e9-9197-73491f67dfad.png)
 # Piano dei costi
 
