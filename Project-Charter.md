@@ -89,3 +89,16 @@ Devo poi considerare una riserva per gli imprevisti e per le attività a cui non
 ***
 
 # Procedure di verifica dell'avanzamento dei lavori
+Si identificano le seguenti MILE STONE:
+1. Proposte dell'architetto 
+2. Scelta del progetto da realizzare
+3. Rilascio permessi condominio e comune
+4. Inizio lavori
+5. Completamento Demolizione
+6. Completamento tubature
+7. Completamento Impianto elettrico
+8. Completamento Muri
+9. Cucina Installata
+10. Completamento stesura pavimento 
+11. Completamento installazione porte e finestre
+12. Completamento installazione Accessori
